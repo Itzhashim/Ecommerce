@@ -1,0 +1,17 @@
+[
+    {
+      "name": "Men's Casual T-shirt",
+      "type": "Men",
+      "description": "Comfortable and stylish casual T-shirt for men",
+      "price": 350,
+      "image": "images/tshirts.jpg"
+    },
+    {
+      "name": "Women's Summer Dress",
+      "type": "Women",
+      "description": "Lightweight and elegant summer dress",
+      "price": 500,
+      "image": "images/dress.jpg"
+    }
+]
+  
